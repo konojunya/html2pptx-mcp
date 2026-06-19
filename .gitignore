@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+*.pptx
+*.log
+.DS_Store
